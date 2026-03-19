@@ -1,0 +1,12 @@
+[project]
+name = "llm-acrobatics"
+version = "0.1.0"
+description = "Explorations in generating poetry using and informed by language ML models"
+requires-python = ">=3.11"
+dependencies = [
+    "gensim>=4.3",
+    "numpy>=1.26",
+    "jupyter>=1.0",
+    "ipykernel>=6.29",
+    "umap-learn>=0.5",
+]
